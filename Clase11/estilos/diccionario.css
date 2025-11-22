@@ -1,0 +1,48 @@
+body {
+    background-color: #8cb5d1;
+    font-family: Arial, sans-serif;
+}
+
+.contenedor {
+    width: 60%;
+    margin: 20px auto;
+    background-color: #a3c8e0;
+    padding: 20px;
+    border: 2px solid #1c3b55;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.buscador {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.buscador input {
+    width: 250px;
+    padding: 3px;
+}
+
+.buscador button {
+    padding: 4px 10px;
+}
+
+.resultado {
+    border: 2px solid #1c3b55;
+    padding: 20px;
+    background-color: #9ac0d8;
+}
+
+.box {
+    width: 80%;
+    margin: 10px auto;
+    padding: 10px;
+    border: 2px solid #1c3b55;
+    text-align: center;
+    background-color: #c2d9e6;
+    font-weight: bold;
+}

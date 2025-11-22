@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diccionario en inglés</title>
+    <link rel="stylesheet" href="estilos/diccionario.css">
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>Diccionario en inglés</h1>
+
+        <div class="buscador">
+            <label for="palabra">Digite la palabra a buscar</label>
+            <input type="text" id="palabra" placeholder="hello">
+            <button id="btnBuscar" type="button">Buscar</button>
+        </div>
+
+       <div class="resultado">
+        <div class="box" id="significado">Significa</div>
+        <div class="box" id="ejemplo">Ejemplos de uso</div>
+        <div class="box" id="audio">audio mp3</div>
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="javascript/diccionario.js"></script>
+</body>
+</html>
